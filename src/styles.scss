@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+$primary: mat.m2-define-palette(mat.$m2-indigo-palette);
+$accent:  mat.m2-define-palette(mat.$m2-blue-grey-palette);
+$warn:    mat.m2-define-palette(mat.$m2-red-palette);
+
+$theme: mat.m2-define-light-theme((
+  color: (primary: $primary, accent: $accent, warn: $warn),
+  typography: mat.m2-define-typography-config($font-family: 'Roboto, Arial, sans-serif'),
+  density: -1 // compacta
+));
+
+@include mat.all-component-themes($theme);
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, Arial, sans-serif; background:#fafafa; }
+
+.container { max-width: 1280px; margin: 0 auto; padding: 16px; }
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: 360px 1fr; }
+@media (max-width: 1024px){ .grid-2 { grid-template-columns: 1fr; } }
+
+.right { text-align: right; }
+.mono { font-feature-settings: 'tnum'; } /* tabular numbers */
+.muted { opacity:.7 }

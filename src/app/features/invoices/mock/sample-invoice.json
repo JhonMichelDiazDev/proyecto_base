@@ -1,0 +1,49 @@
+[{
+  "header": {
+    "InvoiceID": "FE10620",
+    "IssueDate": "2025-06-16",
+    "UUID": "870c8fe0027a8d273e957183e9ab614acb4d20f6f8dba0017fb46bca6d25df0f3abfeda62a5afc556ab7c790fd72ec49",
+    "UUID_schemeName": "CUFE-SHA384",
+    "InvoiceTypeCode": "01",
+    "DocumentCurrencyCode": "COP"
+  },
+  "supplier": {
+    "id": "900688287",
+    "registration_name": "TRITICUS S.A.S"
+  },
+  "customer": {
+    "id": "800109430",
+    "registration_name": "ASG AGENCIA DE SEGUROS LTDA"
+  },
+  "taxes": {
+    "iva_total": 0.0,
+    "iva_by_rate": {
+      "0.00": 0.0
+    }
+  },
+  "totals": {
+    "payable_amount": "613811.00",
+    "currency": "COP"
+  },
+  "lines": [
+    {
+      "line_id": "1",
+      "description": "0000008 CLOUD - MICROSOFT 365 BUSINESS STANDARD (MENSUAL/USUARIO) (01/06/2025 - 30/06/2025)",   
+      "quantity": "8",
+      "unit_code": "94",
+      "net_unit_price": "62577.00",
+      "line_extension_amount": "500616.00",
+      "tax_percent": "0.00"
+    },
+    {
+      "line_id": "2",
+      "description": "0000003 CLOUD - MICROSOFT EXCHANGE ONLINE PLAN 1 (MENSUAL/USUARIO) (01/06/2025 - 30/06/2025)",  
+      "quantity": "5",
+      "unit_code": "94",
+      "net_unit_price": "22639.00",
+      "line_extension_amount": "113195.00",
+      "tax_percent": "0.00"
+    }
+  ]
+}
+]
